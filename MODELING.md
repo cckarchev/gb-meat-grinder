@@ -34,6 +34,7 @@ again, not whether its effect stacks. It is copied from each card.
 ## Buffs vs. debuffs
 
 Classify every effect by **whose state it describes**:
+
 - The **target's state** (−ARM, −DEF, Burning, Tough Hide, already carrying Searing
   Strike) is **enemy-side**: an enemy debuff or condition, shown on the Enemy panel
   (`target: 'enemy'`).
@@ -94,6 +95,7 @@ Damage is resolved **per attack**:
 
 Effects that trigger "when this model damages the target" therefore resolve **after** the
 whole attack.
+
 - A **conditional damage buff** (e.g. _Burning Passion_: +1 DMG while the target is
   Burning) applies to an attack only if the condition was present **before** that attack.
 - An effect applied **after** damage (e.g. _Searing Strike_: the damaged target suffers
@@ -174,6 +176,7 @@ math:
 ## Momentum
 
 A momentous playbook result earns **1 momentum** on a hit, subject to one rule:
+
 - A momentous result **with printed damage** earns momentum only if it **causes damage**.
   If modifiers reduce it to 0 (e.g. a `1` under Tough Hide), its effect was negated: it
   earns nothing, and its chip is shown "zeroed".

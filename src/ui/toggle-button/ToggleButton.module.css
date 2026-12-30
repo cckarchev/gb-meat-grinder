@@ -24,6 +24,11 @@
       border-color var(--duration-fast) ease;
   }
 
+  .toggleButton:disabled {
+    opacity: var(--alpha-40);
+    cursor: not-allowed;
+  }
+
   .toggleButton:hover:not(:disabled) {
     border-color: var(--color-secondary-border-hover);
     background: var(--color-secondary-tint);
@@ -39,11 +44,6 @@
     opacity: var(--alpha-80);
     background: var(--color-accent);
     border-color: transparent;
-  }
-
-  .toggleButton:disabled {
-    opacity: var(--alpha-40);
-    cursor: not-allowed;
   }
 
   @media (--below-tablet) {
