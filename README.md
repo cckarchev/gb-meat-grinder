@@ -23,7 +23,7 @@ Want a beater that isn't here yet? [Open an issue](https://github.com/cckarchev/
 
 ## Commands
 
-Requires Node 24.21 or later (`.node-version`).
+Requires Node 26.15 or later (`.node-version`).
 
 | Command                 | What it does                                        |
 | :---------------------- | :-------------------------------------------------- |
